@@ -1,0 +1,4 @@
+Add INVALID_FLAG
+Allow bits + INVALID and READONLY (controlled in SimDevice if not shared)
+move build methods to simDevice.
+
